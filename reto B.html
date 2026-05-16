@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categorización de Jugadores</title>
+
+    <style>
+
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .contenedor{
+            background-color: rgb(255, 255, 255);
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            width: 320px;
+        }
+
+        h1{
+            color: #0077cc;
+            margin-bottom: 20px;
+        }
+
+        input{
+            width: 85%;
+            padding: 12px;
+            border: 2px solid #4facfe;
+            border-radius: 10px;
+            font-size: 16px;
+            outline: none;
+        }
+
+        button{
+            margin-top: 15px;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 10px;
+            background-color: #0077ff;
+            color: rgb(255, 255, 255);
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover{
+            background-color: #005fcc;
+        }
+
+        #resultado{
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #004c99;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+
+        <h1>Rango del Jugador</h1>
+
+        <input type="number" id="puntaje" placeholder="Escribe un puntaje">
+
+        <br>
+
+        <button onclick="verificarRango()">
+            Verificar
+        </button>
+
+        <p id="resultado"></p>
+
+    </div>
+
+    <script>
+
+        function verificarRango(){
+
+            let puntaje = parseInt(document.getElementById("puntaje").value);
+
+            let resultado = document.getElementById("resultado");
+
+            switch(puntaje){
+
+                case 1:
+                    resultado.innerHTML = "🌟 Principiante";
+                    break;
+
+                case 2:
+                    resultado.innerHTML = "🔥 Pro";
+                    break;
+
+                case 3:
+                    resultado.innerHTML = "👑 Maestro";
+                    break;
+
+                default:
+                    resultado.innerHTML = "❌ Puntaje no válido";
+            }
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Acceso</title>
+
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        }
+
+        .contenedor{
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            box-shadow: 0px 10px 25px rgba(255, 105, 180, 0.3);
+            width: 320px;
+        }
+
+        h1{
+            color: #ff4d88;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .resultado{
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #b30059;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="contenedor">
+        <h1>Sistema de Acceso al Evento</h1>
+        <div class="resultado" id="resultado"></div>
+    </div>
+
+    <script>
+        let edad = parseInt(prompt("Escribe tu edad:"));
+
+        let resultado = document.getElementById("resultado");
+
+        if (edad >= 18) {
+            resultado.textContent = "¡Bienvenido! 💖";
+        } else {
+            resultado.textContent = "Acceso denegado: Menor de edad ❌";
+        }
+    </script>
+
+</body>
+</html>
